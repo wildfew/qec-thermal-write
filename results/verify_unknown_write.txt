@@ -1,0 +1,3 @@
+one redundant CSS sector: 4 checks, 8 legal syndromes, 5 factors, 1032 exact mark identities; matched TV=0, plug-in drift TV=2.1913348e-17
+two redundant CSS sectors: 6 checks, 16 legal syndromes, 7 factors, 1536 exact mark identities; matched TV=0, plug-in drift TV=2.140469e-21
+post-test drift, outside the sufficient sampler bound: minimum lawful preweight=0.0054000039, stale TV=0.026188681, without compensation TV=0.0592308, new matched TV=0

@@ -1,0 +1,10 @@
+Check-moment envelope r=q/(8d): 1524 exact atom and inclusion checks
+One fault, b=1, q=1/4, p_c=1/5, minimum prewrite mass signs +/0/-
+One fault, b=2, q=1/4, p_c=1/17, minimum prewrite mass signs +/0/-
+One fault, b=3, q=1/4, p_c=1/65, minimum prewrite mass signs +/0/-
+One fault, b=4, q=1/4, p_c=1/257, minimum prewrite mass signs +/0/-
+Independent-check drift, Gibbs bit rate=2/7, hidden flip rates=4/32 through 8/32
+Each matched Bernoulli product write has exact TV=0
+  64 checks, window [14, 22], worst-case TV >= 0.005303, stale low-rate compensation TV >= 0.461834
+ 256 checks, window [65, 81], worst-case TV >= 0.172740, stale low-rate compensation TV >= 0.779629
+1024 checks, window [276, 308], worst-case TV >= 0.415101, stale low-rate compensation TV >= 0.985813

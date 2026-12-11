@@ -1,0 +1,6 @@
+BDL dual parity model, 252 inputs on paths of 2 to 7 checks
+BDL replication X model, 3-face link path, 4096 legal parity patterns, 503 nonzero tight cases
+BDL replication X model, 4-face link cycle, 32768 legal parity patterns, 2575 nonzero tight cases
+BDL replication Q model, 2 paired branches, 32 distinct cuts, 5 nonzero tight cases
+BDL replication Q model, 3 subdivided paired branches, 8192 distinct cuts, 37 nonzero tight cases
+BDL replication Q model, 4 paired branches with unequal lengths, 8192 distinct cuts, 94 nonzero tight cases

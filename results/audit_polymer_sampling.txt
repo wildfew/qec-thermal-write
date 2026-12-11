@@ -1,0 +1,5 @@
+History: 4096 assignments, 16 legal, 4 polymers, 16 compatible collections
+Four-site path: 81 configurations, 6561 detailed-balance pairs, 109440 coupling steps, 1296 drift checks
+Five-site star with uncovered center: 81 configurations, 6561 detailed-balance pairs, 114688 coupling steps, 2592 drift checks
+Heat bath: zero-temperature absorption sum 396/391, certified cold marginal / q >= 1.000001173 (q=1/10000, t=24)
+Metropolis: zero-temperature absorption sum 62/49, certified cold marginal / q >= 1.000026383 (q=1/10000, t=24)

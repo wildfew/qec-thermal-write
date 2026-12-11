@@ -1,6 +1,6 @@
 # Exact thermal encoding of three-dimensional quantum memories with unknown write noise
 
-**Qiwei Zhang and Weijian Liu**
+**Qiwei Zhang, Weijian Liu**
 
 ## Abstract
 
